@@ -36,90 +36,139 @@
 
   // 如果不需要头像，则将下面三行的参数注释或删除
   photograph: "profile.jpg",
-  photograph-width: 10em,
-  gutter-width: 2em,
+  photograph-width: 6em,
+  gutter-width: 5em,
 )[
-  = 某某
+  = 唐京伟
 
   #info(
     color: theme-color,
     (
-      icon: fa-phone,
-      content: "(+86) 133-3333-3333",
+      // icon: fa-phone,
+      content: "电话：19848150680",
     ),
     (
-      icon: fa-building-columns,
-      content: "某某大学",
+      // icon: fa-building-columns,
+      content: "邮箱：tangjingwei2002@163.com",
+      link: "mailto:tangjingwei2002@163.com",
     ),
-    (
-      icon: fa-graduation-cap,
-      content: "某某专业",
-    ),
-    (
-      icon: fa-envelope,
-      content: "liming@example.com",
-      link: "mailto:liming@example.com",
-    ),
+    // (
+    //   // icon: fa-graduation-cap,
+    //   content: "学历：硕士研究生",
+    // ),
+    // (
+    //   icon: fa-envelope,
+    //   content: "liming@example.com",
+    //   link: "mailto:liming@example.com",
+    // ),
     (
       icon: fa-github,
-      content: "github.com/liming-dev",
-      link: "https://github.com/liming-dev",
+      content: "Tang-JingWei",
+      link: "https://github.com/Tang-JingWei",
     ),
   )
 ][
   #h(2em)
 
-  *简历内容由 AI 生成，不代表真实内容。*作为一名计算机专业的学生，我专注于全栈开发和云计算技术。具有扎实的编程基础，热衷于开源项目贡献。在校期间参与多个实验室项目，对人工智能和分布式系统有深入研究。
+  *工作积极主动，具有强烈的责任心，有团队精神；具有优秀的分析问题和解决问题的能力；对有挑战性的问题充满激情，不畏难；具备良好的沟通能力和理解能力。*
+  
+  
 ]
 
 
 == #fa-graduation-cap 教育背景
+#edu(
+  [ *哈尔滨工程大学* ],
+  [ *电子信息（控制工程）* ],
+  [ *工学硕士（前30%）* ],
+  date[ 2024 年 9 月 - 2027 年 6 月 ],
+)
 
-#sidebar(with-line: true, side-width: 12%)[
-  2024.06
+#edu(
+  [ *湖南农业大学* ],
+  [ *物联网工程* ],
+  [ *工学学士（前3%）* ],
+  date[ 2020 年 9 月 - 2024 年 6 月 ],
+)
 
-  2020.09
-][
-  *某某大学* · 某某学院 · 某某专业
-
-  GPA: 5 / 5 · Rank: 0%
-]
 
 
 == #fa-wrench 专业技能
 
-#sidebar(with-line: false, side-width: 12%)[
-  *操作系统*
+#sidebar(with-line: false, side-width: -3%)[
+  // *操作系统*
   
-  *掌握*
+  // *掌握*
   
-  *熟悉*
+  // *熟悉*
 
-  *了解*
+  // *了解*
 ][
-  #fa-linux Linux, #h(0.5em) #fa-windows Windows
+  // #fa-linux Linux, #h(0.5em) #fa-windows Windows
   
-  React, JavaScript, Python
-  
-  Vue, TypeScript, Node.js
+  + 熟练使用 C/C++ 编程语言，具有良好的编程习惯；
 
-  Webpack, Java
+  + 掌握 ARM 系列 MCU 的开发、硬件 PCB 的制作、能够独立完成控制系统的软硬件设计和实现：
+
+  + 熟悉 UART/I2C/SPI/CAN/DMA 等外设和 RTOS/Linux 操作系统原理：
+
+  + 了解 Linux 底层字符设备驱动开发、LinuxC应用开发；
+
+  + 熟悉 Linux 多线程、多进程编程和 Linux 进程间通信技术；
+
+  + 了解 HTTP、TCP/UDP、IP 等常见协议；
+
+  + 理解 Linux下I/O 复用技术，能够利用 Socket 进行网络编程，有高并发服务器开发经验；
+
+  + 熟悉 Python、Shell、CMake、Makefile 等其他编程语言和 Qt 图形化开发工具；
+
+  + 熟练使用 GIT 来跟踪和管理项目代码，具有企业级别产品设计、验证、开发、测试、交付经验；
+
 ]
 
 
-== #fa-award 获奖情况
+== #fa-award 获奖经历
 
 #item(
-  [ *互联网+ 大学生创新创业大赛* ],
-  [ *省级金奖* ],
-  date[ 2022 年 10 月 ],
+  [ *第十六届全国大学生电子设计竞赛* ],
+  [ *全国二等奖（队长）* ],
+  date[ 2023 年 8 月 ],
 )
 
 #item(
-  [ *ACM-ICPC 区域赛* ],
-  [ *铜奖* ],
-  date[ 2021 年 12 月 ],
+  [ *2025华为软件精英挑战赛* ],
+  [ *京津冀东北赛区32强(区域赛二等奖)* ],
+  date[ 2025 年 4 月 ],
 )
+
+== #fa-work 实习经历
+
+#item(
+  link(
+    "https://github.com/liming-dev/cloud-platform",
+    [ *景嘉微电子有限公司* ],
+  ),
+  [ *嵌入式软件开发（BSP方向）* ],
+  date[ 2023 年 11 月 – 2024 年 8 月 ],
+)
+
+#tech[ C语言编程、MCU开发、嵌入式BSP开发 ]
+*主要工作：*
++	视频驱动模块项目（项目架构：MCU+FPGA）：
+  - 实现MCU通过EXMC接口访问读写FPGA寄存器；
+  - 开发通过MCU对视频信号输出与切换的控制功能；
+  - 根据客户产品需求，设计并开发OSD多级菜单功能。
++	OEM项目（项目架构：飞腾D2000+FPGA+MCU）：
+  - 移植FreeRtos至MCU、适配开源框架Letter-Shell作为MCU的shell方案；
+  - 开发MCU的ADC、IIC、WDG、UART等外设，实现多路ADC采集、HTG8515驱动等功能；
+  - 与团队FPGA工程师沟通协作，在软件BSP层实现Aurora、SRIO、RS422、XDAC、GPIO、DRAM外设驱动并进行测试。
++ 底板项目（主板的辅助性功能板）：
+  - 开发MCU的GPIO、SPI外设， 编写AD5668芯片驱动以控制输出模拟量、离散量供主板使用；
+  - 采用IIC作为主板CPU和底板MCU之间的通信方式，实现对CPU通过IIC总线打包发送来的数据包进行解析的功能。
+
+*工作表现：*
+- 实习期间获得一次30%的涨薪；
+- 绩效排名前列，实习结束被大屏展示表彰并获得唯一的优秀实习生奖励。
 
 
 == #fa-code 项目经历
@@ -127,42 +176,21 @@
 #item(
   link(
     "https://github.com/liming-dev/cloud-platform",
-    [ *轻量级容器云平台* ],
+    [ *第十六届全国大学生电子设计竞赛无人机组* ],
   ),
-  [ *实验室项目* ],
-  date[ 2022 年 03 月 – 2022 年 12 月 ],
+  [ *比赛项目* ],
+  date[ 2022 年 09 月 – 2023 年 8 月 ],
 )
 
-#tech[ Golang, Docker, Kubernetes ]
-
-基于 Kubernetes 的容器管理平台，提供Web界面的容器编排服务
-
-- 设计实现了基于 RBAC 的多租户权限管理系统
-- 开发了容器资源动态伸缩和负载均衡模块
-- 使用 Prometheus 和 Grafana 构建监控告警系统
-
-#item(
-  link(
-    "https://github.com/liming-dev/distributed-cache",
-    [ *分布式缓存系统* ],
-  ),
-  [ *个人项目* ],
-  date[ 2023 年 01 月 – 2023 年 04 月 ],
-)
-
-#tech[ Golang, Redis, etcd ]
-
-一个支持分布式部署的高性能缓存系统
-
-- 实现了一致性哈希算法进行数据分片
-- 采用 Raft 协议保证集群一致性
-- 支持缓存自动过期和 LRU 淘汰策略
+#tech[ C语言编程、MCU开发、YOLO视觉算法、PID算法 ]
+*主要工作：*
+- 基于开源匿名飞控平台，修改开源代码中底层飞控速度控制逻辑以保证程控下的接管控制；
+- 开发任务流程执行框架，以实现控制代码的复用性、可维护性；
+- 解析获取Jetson nano通过串口发来的定位数据，使用位置式PID控制无人机速度完成巡航任务；
+- 在Jetson nano上部署yolov5模型，巡航途中实时识别地面特征火源，将识别数据回传主控，并加入次数确认逻辑以避免误检情况，对火源的画面偏移量进行低通滤波处理，使用单P控制对准悬停至火源上方。
+- 基于时间调度器实现设备断线检测机制，主控根据掉线状态执行对应的异常处理逻辑，增强系统的鲁棒性。
+*工作表现：*
+- 第十六届全国大学生电子设计竞赛省级一等奖；
+- 第十六届全国大学生电子设计竞赛全国二等奖；
 
 
-== #fa-building-columns 校园经历
-
-#item(
-  [ *计算机学院学生科创中心主席* ],
-  [],
-  date[ 2022 年 09 月 – 2023 年 06 月 ],
-)

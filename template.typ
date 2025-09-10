@@ -1,8 +1,8 @@
 // 字体
 #let font = (
-  main: "IBM Plex Serif",
+  main: "Times New Roman",
   mono: "IBM Plex Mono",
-  cjk: "Noto Serif CJK SC",
+  cjk: "Source Han Serif SC",
 )
 
 // 图标
@@ -40,37 +40,42 @@
   set page(paper: "a4", numbering: "1", margin: margin)
 
   // 基础字体设定
-  set text(font: (font.main, font.cjk), size: size, lang: "zh")
+  set text(font: (font.main, font.cjk), size: size)
+  // set text(font: ("Times New Roman", "KaiTi"))
 
   // 标题及小标题样式
-  show heading: set text(theme-color, 1.1em)
+  show heading: set text(theme-color, 1.5em)
 
   // 二级标题下加一条横线
   show heading.where(level: 2): it => stack(
-    v(0.3em),
-    it,
-    v(0.6em),
-    line(length: 100%, stroke: 0.05em + theme-color),
-    v(0.1em),
+    // v(0.3em),
+    rect(
+      fill: rgb("#43434444"),  // 浅灰色背景
+      inset: (top: 0.3em, bottom: 0.3em, left: 0.5em, right: 0.5em),
+      width: 100%,
+      it
+    ),
+    line(length: 100%, stroke: 0.03em + theme-color),
+    // v(0.1em),
   )
 
   // 更改 bullet list 的图标
-  // set list(indent: 1em, body-indent: 0.8em, marker: faAngleRight)
+  set list(indent: 1em, body-indent: 0.8em)
   // 上面的语句无法精确控制图标位置, 因此改用了下列方法重写 list
-  show list: it => stack(
-    spacing: 0.4em,
-    ..it.children.map(item => {
-      grid(
-        columns: (2em, 1fr),
-        gutter: 0em,
-        box({
-          h(0.75em)
-          fa-angle-right
-        }),
-        pad(top: 0.15em, item.body),
-      )
-    }),
-  )
+  // show list: it => stack(
+  //   spacing: 0.4em,
+  //   ..it.children.map(item => {
+  //     grid(
+  //       columns: (2em, 1fr),
+  //       gutter: 0em,
+  //       box({
+  //         h(0.75em)
+  //         fa-angle-right
+  //       }),
+  //       pad(top: 0.15em, item.body),
+  //     )
+  //   }),
+  // )
 
   // 链接颜色
   show link: set text(fill: theme-color)
@@ -127,7 +132,7 @@
   color: black,
   ..infos,
 ) = {
-  set text(font: (font.mono, font.cjk), fill: color)
+  set text(font: (font.cjk, font.main), fill: color)
   set par(justify: false)
   infos
     .pos()
@@ -175,8 +180,23 @@
 ) = {
   v(0.25em)
   grid(
-    columns: (30%, 1fr, auto),
+    columns: (45%, 1fr, auto),
     gutter: 0em,
     title, desc, endnote,
+  )
+}
+
+// 教育背景
+#let edu(
+  school,
+  major,
+  grade,
+  time,
+) = {
+  v(0.25em)
+  grid(
+    columns: (20%, 1fr, 1fr, 1fr),
+    gutter: 2em,
+    school, major, grade, time,
   )
 }
